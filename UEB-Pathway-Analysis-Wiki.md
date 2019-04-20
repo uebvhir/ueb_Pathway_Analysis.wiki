@@ -8,10 +8,10 @@ There is a huge variety of methods and tools for doing pathway analysis. [Khatri
 
 We start providing three recommendations. As it will be seen this does not mean three programs but three approaches that can be undertaken to do a basic pathway analysis from a list of features. As the page progresses we expect to add more examples, more tools, and more explanations.
 
-# Tools for Pathway Analysis
+# Tools and methods for Pathway Analysis
 
 The three approaches described below differ in sophistication and in difficulty. 
-1. The first and simplest one only requires providing a list of genes and going through some web pages that do some variation of *enrichment analysis* 
+1. The first and simplest one only requires providing a list of genes and going through some web pages that do some variation of *enrichment analysis*. 
 2. A second one is a protocol described in a recent Nature paper that requires using a variety of programs to be completed. While "intended for biologists" it requires at least some time to learn what each tool does, how to set the parameters and how to interpret the results.
 3. The last one relies on Bioconductor and R, and as such, it assumes requires some familiarity with the use of R for bioinformatic analysis.
 
@@ -24,3 +24,12 @@ The three approaches described below differ in sophistication and in difficulty.
 2. If one wishes to do more complete or sophisticated analysis one can turn to a recently published nature protocol: [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://www.nature.com/articles/s41596-018-0103-9). This protocol shows how to use some publicly available tools for going from basic enrichment analysis to visualization of results and, what is more important, to a guided interpretation. The protocol is pay-only but a preprint is available at biorXiv: [Pathway enrichment analysis of -omics data (preprint)](https://www.biorxiv.org/content/biorxiv/early/2017/12/12/232835.full.pdf).
 
 3. Last but not least one can always use state of the art tools available from the [Bioconductor project](http://bioconductor.org). Bioconductor contains many options for doing similar or distinct analyses. In order to avoid getting lost in the myriad of options is the [Clusterprofiler package](https://www.bioconductor.org/packages/release/bioc/vignettes/clusterProfiler/inst/doc/clusterProfiler.html)
+
+## References and web sites
+
+### Courses and tutorials on pathway analysis
+* https://wiki.bits.vib.be/index.php/Functional_annotation_and_enrichment_analysis
+* https://bioinformatics.ca/workshops/pathway-and-network-analysis-of-omics-data/  
+* A PLoS Computational Biology tutorial was presented at ISMB 2010: [Pathway Analysis of Expression Data: Deciphering Functional Building Blocks of Complex Diseases](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102754/).
+
+* Materials from an old CNIO course on Functional Analysis (the web page is not available): http://bioinfo.cnio.es/files/training/Functional_Analysis_Course/ 
