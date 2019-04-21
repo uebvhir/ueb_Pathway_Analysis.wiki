@@ -32,6 +32,12 @@ We are convinced that the right way to proceed is first answering the second que
 
 With this aim in mind, we have compiled some materials that we have found on the web -including ours- that can provide a gentle introduction to this topic, easier to do than to define.
 
+## References
+
+There are many references on pathway analysis of omics data. Indeed one might even think that there are *too many* papers on this topic because many of the methods or tools available seem to be minor variations of pre-existing methods or tools. 
+Instead of trying to do an exhaustive list of papers we simply present a few papers which seem relevant to us. For a longer or more complete list see the references therein.
+
+
 ## Courses and tutorials on pathway analysis
 * [Bioinformatics Canada](www.bioinformatics.ca) teaches great bioinformatics courses on a yearly basis. Besides this, they make the materials of courses from previous years freely available on their web site. One of such courses is [Pathway and Network analysis of omics data]( https://bioinformatics.ca/workshops/pathway-and-network-analysis-of-omics-data/)  
 * [VIB Bioinformatics Core](https://www.bits.vib.be/) is another must-stop place when looking for training materials. [Here](https://wiki.bits.vib.be/index.php/Functional_annotation_and_enrichment_analysis) are some tutorials on enrichment analysis using a variety of tools.
