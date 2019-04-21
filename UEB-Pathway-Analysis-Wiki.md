@@ -37,6 +37,10 @@ With this aim in mind, we have compiled some materials that we have found on the
 There are many references on pathway analysis of omics data. Indeed one might even think that there are *too many* papers on this topic because many of the methods or tools available seem to be minor variations of pre-existing methods or tools. 
 Instead of trying to do an exhaustive list of papers we simply present a few papers which seem relevant to us. For a longer or more complete list see the references therein.
 
+* Khatri, P., Sirota, M., & Butte, A. J. (2012). Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges. PLOS Computational Biology, 8(2), e1002375. https://doi.org/10.1371/journal.pcbi.1002375
+* Emmert-Streib, F., & Glazko, G. V. (2011). Pathway analysis of expression data: deciphering functional building blocks of complex diseases. PLoS Computational Biology, 7(5), e1002053. https://doi.org/10.1371/journal.pcbi.1002053
+* García-Campos, M. A., Espinal-Enríquez, J., & Hernández-Lemus, E. (2015). Pathway Analysis: State of the Art. Frontiers in Physiology, 6, 383. https://doi.org/10.3389/fphys.2015.00383
+* Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., … Bader, G. D. (2017). Pathway enrichment analysis of -omics data. BioRxiv, 232835. https://doi.org/10.1101/232835
 
 ## Courses and tutorials on pathway analysis
 * [Bioinformatics Canada](www.bioinformatics.ca) teaches great bioinformatics courses on a yearly basis. Besides this, they make the materials of courses from previous years freely available on their web site. One of such courses is [Pathway and Network analysis of omics data]( https://bioinformatics.ca/workshops/pathway-and-network-analysis-of-omics-data/)  
