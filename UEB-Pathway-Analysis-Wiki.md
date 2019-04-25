@@ -15,11 +15,15 @@ The three approaches described below differ in sophistication and in difficulty.
 2. A second one is a protocol described in a recent Nature paper that requires using a variety of programs to be completed. While "intended for biologists" it requires at least some time to learn what each tool does, how to set the parameters and how to interpret the results.
 3. The last one relies on Bioconductor and R, and as such, it assumes requires some familiarity with the use of R for bioinformatic analysis.
 
-# Some options for pathway analysis 
+# Some approaches for pathway analysis 
+
+This section does not discuss specific tools or methods for pathway analyses. Instead, it mentions three different approaches that one researcher can adopt when she is faced with the mission of *"doing a pathway analysis of my gene list"*
 
 1. The simplest way to do pathway analysis consists of using one of the tools embedded in popular pathway databases such as [The Gene Ontology](www.geneontology.org) and [Reactome](www.reactome.org). Each website contains some tool to do pathway analysis.
   - The Gene Ontology ([www.geneontology.org](www.geneontology.org)) provides a form for doing *Gene Enrichment Analysis* in its front page. Just paste a list of identifiers and press "launch". Simple help is provided by pressing a "?" symbol.
   - The Reactome web site ([www.reactome.org]()) has an option to do data analysis ("Analyze Data") which allow doing a step by step enrichment analysis. Besides the examples contained in the site, one can find a short online tutorial on using this tool in the EMBL web site: [Reactome: Tools for analysis of biological pathways](https://www.ebi.ac.uk/training/online/course/reactome-tools-analysis-biological-pathways).
+
+There are many other web pages or standalone programs that can be used to do pathway analysis. See some of them in the "Pathway Analysis Tools" section.
 
 2. If one wishes to do more complete or sophisticated analysis one can turn to a recently published nature protocol: [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://www.nature.com/articles/s41596-018-0103-9). This protocol shows how to use some publicly available tools for going from basic enrichment analysis to visualization of results and, what is more important, to a guided interpretation. The protocol is pay-only but a preprint is available at biorXiv: [Pathway enrichment analysis of -omics data (preprint)](https://www.biorxiv.org/content/biorxiv/early/2017/12/12/232835.full.pdf).
 
